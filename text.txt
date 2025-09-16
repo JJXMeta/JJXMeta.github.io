@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JJXMeta Marketing – Networking, Community Building, Connecting Brands.">
+  <title>JJXMeta Marketing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2rem;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 600;
+    }
+    .hero {
+      background: linear-gradient(to right, #0072ff, #00c6ff);
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+    }
+    .section {
+      padding: 60px 20px;
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+    }
+    .services h3,
+    .networking h3,
+    .about h3,
+    .contact h3 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #0072ff;
+    }
+    .services p,
+    .networking p,
+    .about p,
+    .contact p {
+      font-size: 1rem;
+      margin-bottom: 15px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #0072ff;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background: #005fcc;
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    footer a {
+      color: #00c6ff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .highlight {
+      font-weight: bold;
+      color: #0072ff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>JJXMeta Marketing</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#networking">Networking</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>We Grow Brands. We Drive Results.</h2>
+    <p>JJXMeta is a digital marketing company helping businesses build their online presence and increase revenue.</p>
+  </section>
+
+  <section id="services" class="section services">
+    <h3>Our Services</h3>
+    <p>✔️ Social Media Marketing & Management</p>
+    <p>✔️ Content Creation & Branding</p>
+    <p>✔️ Paid Advertising & Growth Campaigns</p>
+    <p>✔️ Strategy & Consulting</p>
+  </section>
+
+  <section id="networking" class="section networking">
+    <h3>Networking & Community</h3>
+    <p>We specialize in <span class="highlight">networking</span>, <span class="highlight">community building</span>, and <span class="highlight">connecting brands</span> to opportunities.</p>
+    <p>Join our <strong>Live X Spaces</strong> every day at <strong>12:00 EST</strong> for real-time discussions and networking.</p>
+    <a href="https://x.com/JJXMeta" class="btn" target="_blank">Join Our X Space</a>
+  </section>
+
+  <section id="about" class="section about">
+    <h3>About JJXMeta</h3>
+    <p>At JJXMeta, we blend creativity and data to deliver marketing strategies that work. Our mission is to empower businesses to reach more customers and build lasting brand loyalty.</p>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h3>Contact Us</h3>
+    <p>Interested in working with us? Let’s talk!</p>
+    <a href="https://x.com/JJXMeta" class="btn" target="_blank">Connect on X (Twitter)</a>
+    <p>Or email us at: <a href="mailto:contact@jjxmeta.com">contact@jjxmeta.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 JJXMeta Marketing | Follow us on <a href="https://x.com/JJXMeta" target="_blank">@JJXMeta</a></p>
+  </footer>
+</body>
+</html>
